@@ -1,0 +1,87 @@
+{
+  "format": "uncanned-inventory/1",
+  "exportedAt": "2026-12-03T18:46:37.441Z",
+  "tables": {
+    "settings": [],
+    "entries": [
+      {
+        "id": 1,
+        "type": "in",
+        "date": "2026-12-04",
+        "batch_no": "Batch-1",
+        "mfg_date": "2026-08-30",
+        "expiry_date": "2027-05-31",
+        "category": null,
+        "channel": null,
+        "party": null,
+        "ref_no": null,
+        "courier": null,
+        "reason": null,
+        "notes": null,
+        "lines": null,
+        "created_by": {
+          "user": "Vamshi"
+        },
+        "created_at": "2026-12-03T18:37:07.433Z",
+        "updated_by": null,
+        "updated_at": null,
+        "deleted_by": null,
+        "deleted_at": null
+      }
+    ],
+    "entry_items": [
+      {
+        "entry_id": 1,
+        "flavour": "MB",
+        "cans": 47
+      },
+      {
+        "entry_id": 1,
+        "flavour": "OS",
+        "cans": 285
+      },
+      {
+        "entry_id": 1,
+        "flavour": "GL",
+        "cans": 357
+      }
+    ],
+    "counts": [],
+    "count_items": [],
+    "merch_items": [],
+    "merch_entries": [],
+    "merch_entry_items": [],
+    "merch_counts": [],
+    "merch_count_items": [],
+    "audit": [
+      {
+        "id": 1,
+        "at": "2026-12-03T18:35:20.360Z",
+        "user_id": {
+          "user": "Vamshi"
+        },
+        "user_name": "Vamshi",
+        "action": "create",
+        "entity": "user",
+        "entity_id": 1,
+        "summary": "Set up the app with admin Vamshi",
+        "before_json": null,
+        "after_json": null
+      },
+      {
+        "id": 2,
+        "at": "2026-12-03T18:37:07.496Z",
+        "user_id": {
+          "user": "Vamshi"
+        },
+        "user_name": "Vamshi",
+        "action": "create",
+        "entity": "entry",
+        "entity_id": 1,
+        "summary": "Added batch #1: 689 cans, batch Batch-1",
+        "before_json": null,
+        "after_json": "{\"id\":1,\"type\":\"in\",\"date\":\"2026-12-04\",\"batchNo\":\"Batch-1\",\"mfgDate\":\"2026-08-30\",\"expiryDate\":\"2027-05-31\",\"category\":null,\"channel\":null,\"channelName\":null,\"party\":null,\"refNo\":null,\"courier\":null,\"reason\":null,\"notes\":null,\"lines\":null,\"packText\":null,\"items\":{\"MB\":47,\"OS\":285,\"GL\":357},\"total\":689,\"createdBy\":1,\"createdByName\":\"Vamshi\",\"createdAt\":\"2026-12-03T18:37:07.433Z\",\"updatedByName\":null,\"updatedAt\":null,\"deletedByName\":null,\"deletedAt\":null}"
+      }
+    ]
+  }
+}

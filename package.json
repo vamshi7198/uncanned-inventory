@@ -7,7 +7,9 @@
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
-    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js",
+    "export-data": "node --disable-warning=ExperimentalWarning scripts/data.js export",
+    "import-data": "node --disable-warning=ExperimentalWarning scripts/data.js import"
   },
   "engines": {
     "node": ">=22.13"

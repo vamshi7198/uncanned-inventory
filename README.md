@@ -37,6 +37,21 @@ Everyone must reach **the same server** to see the same numbers. Either:
 - The admin can download a full copy anytime from **Settings → Data**.
 - To restore: stop the app, replace `DATA_DIR/inventory.db` with a backup file, then start the app again.
 
+## Keeping the data in git
+
+The database itself is never committed: it holds login PINs in hashed form, and a short PIN can be guessed from its hash. Instead, the stock data is exported to a readable file:
+
+```bash
+npm run export-data      # writes seed/data.json: batches, shipments, returns, counts, PR items, change log
+git add seed/data.json && git commit -m "Data snapshot" && git push
+```
+
+The file contains no users, PINs or logins; each entry records who entered it by name only.
+
+To load it into a **new** install (e.g. after deploying): open the app, create the admin, then run `npm run import-data`, with `DATA_DIR` set to that server's data folder. Entries are linked to people with the same name, otherwise to the admin. The import refuses to run on a database that already has entries, so nothing gets doubled.
+
+The snapshot is only as fresh as the last export, so the daily backups still matter.
+
 ## First-day setup tips
 
 - **Existing stock**: enter what's already in the warehouse as a batch (one per real batch if you know them, otherwise one batch named `OPENING`).
